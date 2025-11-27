@@ -1,0 +1,97 @@
+html, body {
+    margin:0;
+    padding: 0;
+}
+
+body {
+    color: white;
+}
+
+#red {
+  background-color:red;
+  grid-area: red;
+}
+#orange{
+  background-color:orange;
+  grid-area: orange;
+}
+#yellow{
+  background-color:yellow;
+  grid-area: yellow;
+}
+#green{
+  background-color:green;
+  grid-area: green;
+}
+#blue{
+  background-color:blue;
+  grid-area: blue;
+}
+#indigo{
+  background-color:indigo;
+  grid-area:indigo;
+}
+#violet{
+  background-color: violet; 
+  grid-area: violet;
+
+}
+#black {
+  background-color:black;
+  grid-area: black;
+}
+
+.grid-container div {
+    text-align:center;
+    border: 2px solid black;
+    display:grid;
+    align-items:center;
+}
+ 
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: repeat(9, 1fr);
+  gap: 3px;
+  grid-template-areas: 
+  "red  blue"
+  "red  blue"
+  "red  blue"
+  "green  yellow"
+  "green  yellow"
+  "green  yellow"
+  "violet black"
+  "violet black"
+  "violet black";
+  width: 100vw;
+  height: 100vh;
+
+}
+
+@media screen and (width < 500px){
+#indigo{
+  display:none
+}
+#orange{
+  display: none
+}
+}
+
+@media screen and (width > 500px){
+  .grid-container {
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  grid-template-areas: 
+  "red    red    red    red   yellow"
+  "green  green  green  blue  yellow"
+  "indigo indigo violet violet yellow"
+  "black  black  black  black  yellow";
+
+}
+
+#orange{
+  display: none
+} 
+}
+
+ 
+
