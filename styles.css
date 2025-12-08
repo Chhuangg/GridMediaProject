@@ -1,0 +1,51 @@
+body {
+  margin: 5px;
+  height: 100vh;         
+  background-color: rgb(255, 243, 214);
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: xx-large;
+}
+
+#layout {
+  display: grid;
+  width: 60%;
+  margin: 1vh auto;
+  text-align: center;
+  border: 4px solid rgb(223, 225, 107);
+  border-radius: 10px;
+  padding: 2%;
+  padding-bottom: 8%;
+  gap: 4%;
+}
+
+ 
+.imgIntro {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);  
+  gap: 2%;  
+
+}
+.imgIntro img {
+  width: 100%;  
+  height: 100%;
+  border-radius: 8px;
+}
+
+nav {
+   font-size: 1vw; 
+}
+
+
+@media screen and (width < 700px){
+ .imgIntro {
+    grid-template-columns: 1fr;  
+}
+ nav {
+   font-size: 2.9vw; 
+}
+
+#layout{
+  margin: 0 auto;
+  font-size: x-large;
+}
+}
